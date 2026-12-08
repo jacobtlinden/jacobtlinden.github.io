@@ -5,6 +5,10 @@ permalink: /publications/
 author_profile: true
 ---
 
+J. Linden, T. Askham, and J. Hoskins, "A Boundary Integral Equation Formulation for Generalized Impedance Boundary Conditions in 3D," Dec. 7, 2026, arXiv: [arXiv:2612.08370](https://arxiv.org/abs/2612.08370)
+
+
+
 J. Linden, F. Vico, J. Hoskins, and M. Rachh, “Efficient BIE-based Shape Optimization for the Design of mm-Wave Lenses,” in Fundamental challenges and novel methodologies in the next-generation computational electromagnetics, Dublin, Ireland: IEEE, Apr. 2026.
 
 
